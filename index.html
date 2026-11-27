@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Space | Student Essentials</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="promo">
+        Make Every Study Moment Better ♡
+    </div>
+
+    <header>
+        <a href="#home" class="logo">study<span>space.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#tips">Study Tips</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <button class="cart-button" onclick="showCart()">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </button>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">YOUR STUDY COMPANION</p>
+
+                <h1>
+                    Make studying<br>
+                    more <span>beautiful.</span>
+                </h1>
+
+                <p>
+                    Temukan perlengkapan belajar yang membuat
+                    setiap aktivitas kuliah lebih nyaman dan menyenangkan.
+                </p>
+
+                <a href="#products" class="main-button">Shop Now →</a>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="hero-card">
+                    <span>📚</span>
+                    <h3>Study Better</h3>
+                    <p>One page at a time.</p>
+                </div>
+                <span class="decoration-star">✦</span>
+            </div>
+        </section>
+
+        <!-- PRODUCTS -->
+        <section class="products-section" id="products">
+
+            <div class="section-heading">
+                <p class="eyebrow">OUR COLLECTION</p>
+                <h2>Study Essentials</h2>
+                <p>Perlengkapan kecil untuk semangat belajar yang lebih besar.</p>
+            </div>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Cari produk..."
+                class="search-input"
+            >
+
+            <div class="categories">
+                <button class="category active" data-filter="all">All Products</button>
+                <button class="category" data-filter="notebook">Notebooks</button>
+                <button class="category" data-filter="writing">Writing Tools</button>
+                <button class="category" data-filter="accessories">Accessories</button>
+                <button class="category" data-filter="bags">Bags</button>
+            </div>
+
+            <div class="product-grid">
+
+                <!-- NOTEBOOK 1 -->
+                <article class="product-card" data-category="notebook">
+                    <div class="product-image">
+                        <img src="images/notebook.jpg" alt="Pastel Spiral Notebook">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">NOTEBOOK</span>
+                        <h3>Pastel Spiral Notebook</h3>
+                        <p>Buku catatan spiral untuk kegiatan kuliah.</p>
+                        <div class="product-bottom">
+                            <strong>Rp25.000</strong>
+                            <button onclick="addToCart('Pastel Spiral Notebook', 25000)">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- NOTEBOOK 2 -->
+                <article class="product-card" data-category="notebook">
+                    <div class="product-image">
+                        <img src="images/journal.jpg" alt="Minimalist Study Journal">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">NOTEBOOK</span>
+                        <h3>Minimalist Study Journal</h3>
+                        <p>Jurnal sederhana untuk mencatat kegiatan.</p>
+                        <div class="product-bottom">
+                            <strong>Rp32.000</strong>
+                            <button onclick="addToCart('Minimalist Study Journal', 32000)">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PLANNER -->
+                <article class="product-card" data-category="notebook">
+                    <div class="product-image">
+                        <img src="images/planner.jpg" alt="Daily Planner">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">NOTEBOOK</span>
+                        <h3>Daily Planner</h3>
+                        <p>Planner untuk mengatur jadwal harian.</p>
+                        <div class="product-bottom">
+                            <strong>Rp28.000</strong>
+                            <button onclick="addToCart('Daily Planner', 28000)">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- HIGHLIGHTER -->
+                <article class="product-card" data-category="writing">
+                    <div class="product-image">
+                        <img src="images/highlighter.jpg" alt="Colorful Highlighter Set">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">WRITING TOOLS</span>
+                        <h3>Colorful Highlighter Set</h3>
+                        <p>Stabilo warna-warni untuk menandai catatan.</p>
+                        <div class="product-bottom">
+                            <strong>Rp18.000</strong>
+                            <button onclick="addToCart('Colorful Highlighter Set', 18000)">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PEN -->
+                <article class="product-card" data-category="writing">
+                    <div class="product-image">
+                        <img src="images/pen.jpg" alt="Classic Black Pen">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">WRITING TOOLS</span>
+                        <h3>Classic Black Pen</h3>
+                        <p>Pulpen hitam untuk menulis sehari-hari.</p>
+                        <div class="product-bottom">
+                            <strong>Rp5.000</strong>
+                            <button onclick="addToCart('Classic Black Pen', 5000)">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PENCIL CASE -->
+                <article class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="images/pencil-case.jpg" alt="Cute Pencil Case">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ACCESSORIES</span>
+                        <h3>Cute Pencil Case</h3>
+                        <p>Tempat alat tulis agar lebih terorganisir.</p>
+                        <div class="product-bottom">
+                            <strong>Rp22.000</strong>
+                            <button onclick="addToCart('Cute Pencil Case', 22000)">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- STICKY NOTES -->
+                <article class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="images/sticky-notes.jpg" alt="Pastel Sticky Notes">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ACCESSORIES</span>
+                        <h3>Pastel Sticky Notes</h3>
+                        <p>Kertas catatan kecil untuk pengingat.</p>
+                        <div class="product-bottom">
+                            <strong>Rp12.000</strong>
+                            <button onclick="addToCart('Pastel Sticky Notes', 12000)">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BACKPACK -->
+                <article class="product-card" data-category="bags">
+                    <div class="product-image">
+                        <img src="images/backpack.jpg" alt="Student Backpack">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">BAGS</span>
+                        <h3>Student Backpack</h3>
+                        <p>Tas ransel untuk membawa perlengkapan kuliah.</p>
+                        <div class="product-bottom">
+                            <strong>Rp125.000</strong>
+                            <button onclick="addToCart('Student Backpack', 125000)">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- STUDY TIPS -->
+        <section class="tips-section" id="tips">
+
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE INSPIRATION</p>
+                <h2>Study Tips</h2>
+                <p>Kebiasaan sederhana untuk belajar lebih teratur.</p>
+            </div>
+
+            <div class="tips-grid">
+
+                <div class="tip-card">
+                    <span>🗓️</span>
+                    <h3>Plan Your Day</h3>
+                    <p>Buat daftar tugas agar kegiatan belajar lebih terarah.</p>
+                </div>
+
+                <div class="tip-card">
+                    <span>⏰</span>
+                    <h3>Take a Break</h3>
+                    <p>Beristirahat sejenak setelah belajar agar tetap fokus.</p>
+                </div>
+
+                <div class="tip-card">
+                    <span>📝</span>
+                    <h3>Write Your Notes</h3>
+                    <p>Catat poin penting supaya materi lebih mudah dipahami.</p>
+                </div>
+
+                <div class="tip-card">
+                    <span>📵</span>
+                    <h3>Stay Focused</h3>
+                    <p>Kurangi gangguan ketika sedang mengerjakan tugas.</p>
+                </div>
+
+                <div class="tip-card">
+                    <span>🧹</span>
+                    <h3>Keep It Tidy</h3>
+                    <p>Rapikan meja belajar supaya lebih nyaman digunakan.</p>
+                </div>
+
+                <div class="tip-card">
+                    <span>💗</span>
+                    <h3>Be Consistent</h3>
+                    <p>Belajar sedikit demi sedikit secara konsisten.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about-section" id="about">
+            <p class="eyebrow">ABOUT US</p>
+            <h2>A Little Space for Better Learning.</h2>
+            <p>
+                Study Space adalah toko perlengkapan belajar yang menyediakan
+                berbagai kebutuhan mahasiswa, mulai dari notebook, alat tulis,
+                aksesori meja belajar, hingga tas.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#home" class="logo">study<span>space.</span></a>
+        <p>Make Every Study Moment Better ♡</p>
+        <small>© 2026 Study Space. All Rights Reserved.</small>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
